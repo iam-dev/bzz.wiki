@@ -13,5 +13,10 @@ base on Universal Basic Income (UBI).
 
 ## Introduction and description of the system
 
+## Universal Basic Income
+
+
+## How Ants Solve the Inequality Problem
+
 
 
