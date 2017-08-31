@@ -13,6 +13,7 @@ base on Universal Basic Income (UBI).
 
 ## Introduction and description of the system
 
+# Theory
 ## Universal Basic Income
 
 
