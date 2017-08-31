@@ -1,6 +1,6 @@
 > A Next-Generation Swarm Artificial Intelligence Blockchain base on Universal Basic Income
 
-### The Bzz Swarm AI
+# The Bzz Swarm AI
 Elky Bachtiar
 
 September 1, 2017. Version 0.1
